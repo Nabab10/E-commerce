@@ -1,0 +1,152 @@
+/* styles.css */
+body {
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+}
+
+.sidebar {
+    width: 300px;
+    background: #ffffff;
+    border-right: 1px solid #e0e0e6;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.conversation-list {
+    margin-top: 20px;
+}
+
+.conversation {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e6;
+}
+
+.conversation:hover {
+    background-color: #f0f0f5;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.conversation-info {
+    flex-grow: 1;
+}
+
+.conversation-info strong {
+    display: block;
+    font-size: 1rem;
+    color: #333;
+}
+
+.conversation-info p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #777;
+}
+
+.message-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    padding: 20px;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e6;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.message-header h3 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #333;
+}
+
+.message-options button {
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.message-content {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.message {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.message.reply {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.message-text {
+    background: #f1f1f1;
+    border-radius: 5px;
+    padding: 10px;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+.message.reply .message-text {
+    background: #dcf8c6;
+}
+
+.message-input {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #e0e0e6;
+    padding-top: 10px;
+}
+
+.message-input textarea {
+    flex-grow: 1;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    resize: none;
+    height: 60px;
+    font-size: 1rem;
+}
+
+.message-input button {
+    margin-left: 10px;
+    padding: 10px 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
